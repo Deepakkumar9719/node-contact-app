@@ -1,0 +1,7 @@
+## Contact APP CRUD Operation  ##
+
+# using node js, express, mongoDB
+
+## .env
+PORT = 3000
+MONGO_URL = 'mongodb://127.0.0.1:27017/contacts-crud'
